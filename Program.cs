@@ -1,5 +1,5 @@
 ﻿using System;
-namespace uppgift5_1
+namespace uppgift5._1
 {
 
     class Program
